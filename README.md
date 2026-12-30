@@ -1,6 +1,6 @@
 # Hi, I'm Jay Gohil 👋
 
-**Senior Full-Stack Engineer** with **5+ years** of experience building scalable backend systems, cross-platform **Flutter** apps, and production **AI & LLM** products.
+**Senior Full-Stack Engineer** of experience building scalable backend systems, cross-platform **Flutter** apps, and production **AI & LLM** products.
 
 📍 Ahmedabad, Gujarat, India · 💼 Senior Developer (Full Stack) at **Sigma Solve Inc.**
 
